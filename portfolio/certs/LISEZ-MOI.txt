@@ -1,0 +1,2 @@
+Placez ici vos certifications (PDF) et leurs aperçus (JPG).
+Les noms de fichiers sont à renseigner dans data.js.
